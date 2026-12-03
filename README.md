@@ -44,6 +44,7 @@ Every directory is a [stow](https://www.gnu.org/software/stow/) package rooted h
 | [btop/](btop/) | btop config |
 | [sway/](sway/) | sway session, waybar, mako, wofi, `environment.d`, helper scripts |
 | [hex/](hex/) | Hex dictation settings snapshot (applied by `scripts/hex-settings-restore.sh`, not stowed) |
+| [zapfast/](zapfast/) | ZapFast WhatsApp theme: monochrome `Monoc` |
 | [gnome/](gnome/) | dconf dumps, monitors, mimeapps, autostart, wallpaper |
 | [fonts/](fonts/) | JetBrainsMono Nerd Font |
 | [packages/](packages/) | snapshots + picker |
