@@ -110,6 +110,9 @@ for_window [app_id="nm-connection-editor"] floating enable
 # Obsidian: frosted like wezterm — translucent window, swayfx blurs behind it.
 for_window [app_id="md.obsidian.Obsidian"] opacity 0.80
 
+# wezterm: gentler frost than the global 3 passes / radius 10.
+for_window [app_id="org.wezfurlong.wezterm"] blur_passes 2, blur_radius 5
+
 # Keep the screen awake while anything is fullscreen (video, calls, games).
 # Covers Wayland via app_id and XWayland via class.
 for_window [app_id=".*"] inhibit_idle fullscreen
