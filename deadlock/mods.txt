@@ -1,0 +1,18 @@
+CompLock pack, made with the Pack Builder. pak01 loads first, and a lower number wins when two paks
+change the same file. Delete these files to remove it, then verify the game files in Steam.
+
+pak01_dir.vpk  HUD++  (hud.vpk)
+pak02_dir.vpk  Particle Pruning (stock tracers and hit effects)  (particlepruning_stocktracers.vpk)
+pak03_dir.vpk  Sound stack update cap  (soundcap.vpk)
+pak05_dir.vpk  jcStani's HP Bars  (hpbars.vpk)
+pak06_dir.vpk  Low detail map  (lowdetailmap.vpk)
+pak07_dir.vpk  No Cloth  (nocloth_dir.vpk)
+
+gameinfo.gi: CompLock's, with
+  "citadel_damage_text_batching_window_individual" "2"
+  "citadel_unit_status_healthbar_highlight_speed" "100"
+  "cloth_update" "false"
+  "cl_disable_ragdolls" "true"
+  "citadel_unit_status_breakpoint_line_small_amt" "1000000"
+
+This pack in the Pack Builder: https://deadlockconfig.com/?pack=soundcap,particles:stock,lowdetailmap,cloth,ragdolls,hpbars,ticklines#build
